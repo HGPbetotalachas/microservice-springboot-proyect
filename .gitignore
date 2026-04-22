@@ -1,0 +1,60 @@
+# =========================
+# Java / Maven
+# =========================
+target/
+*.log
+*.class
+
+# =========================
+# Spring Boot
+# =========================
+*.jar
+*.war
+*.ear
+
+# =========================
+# IDEs
+# =========================
+
+## IntelliJ
+.idea/
+*.iml
+
+## Eclipse
+.project
+.classpath
+.settings/
+
+## VS Code
+.vscode/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+*.env
+application-local.yml
+application-dev.yml
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Node (por si agregas frontend después)
+# =========================
+node_modules/
+dist/
+
+# =========================
+# Docker (opcional)
+# =========================
+*.pid
